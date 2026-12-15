@@ -1,0 +1,8 @@
+node_modules
+dist
+*.local
+.env
+.env.*
+.mcp.json
+supabase/.temp
+.DS_Store
